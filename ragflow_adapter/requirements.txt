@@ -1,0 +1,14 @@
+# Core inference (HuggingFace backend)
+torch>=2.5
+transformers==4.57.6
+accelerate
+einops
+# MonkeyOCRv2 pipeline (geometry preprocessor + PDF rendering)
+opencv-python-headless
+pypdfium2==5.10.1
+Pillow
+requests
+# API service
+fastapi
+uvicorn
+python-multipart

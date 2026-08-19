@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Runtime artifacts (keep output/demo as PR evidence via !-exception if desired)
+output/*
+!output/demo/
+!output/demo/**
+*.log
+
+# Local test PDFs (large binaries, regenerate via README instructions)
+test_pdfs/*.pdf
+!test_pdfs/demo_set/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
