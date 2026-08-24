@@ -1,0 +1,33 @@
+{
+ "_parse_type": "vlm",
+ "_version_name": "monkeyocrv2-ragflow-adapter",
+ "pdf_info": [
+  {
+   "page_idx": 0,
+   "page_size": [
+    1654,
+    2339
+   ],
+   "para_blocks": [],
+   "preproc_blocks": []
+  },
+  {
+   "page_idx": 1,
+   "page_size": [
+    1654,
+    2339
+   ],
+   "para_blocks": [],
+   "preproc_blocks": []
+  },
+  {
+   "page_idx": 2,
+   "page_size": [
+    1654,
+    2339
+   ],
+   "para_blocks": [],
+   "preproc_blocks": []
+  }
+ ]
+}
